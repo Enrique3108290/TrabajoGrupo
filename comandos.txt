@@ -1,0 +1,4 @@
+
+git add datos2.txt
+git commit -m "Agregar archivos"
+git push origin main
